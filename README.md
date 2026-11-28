@@ -24,4 +24,4 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/aforamitdev/aforamitdev/main/assets/footer.svg" alt="What should we build next? Say hello!"></p>
 
-<p align="center"><a href="https://www.linkedin.com/in/aforamit/">LinkedIn</a> · <a href="https://raicomputer.com">Rai Computer</a></p>
+<p align="center"><a href="https://www.linkedin.com/in/aforamit/">LinkedIn</a> · <a href="https://x.com/aforamitrai">X</a> · <a href="https://raicomputer.com">Rai Computer</a></p>
