@@ -18,7 +18,6 @@
   <a href="https://raicomputer.com"><img src="https://raw.githubusercontent.com/aforamitdev/aforamitdev/main/assets/project-6.svg" alt="Rai Computer — IT services platform for Mumbai: hardware marketplace, service areas, quotations and AMC." width="49%"></a>
 </p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/aforamitdev/aforamitdev/main/assets/experience.svg" alt="Experience: Software Engineer at KatanaPIM (Feb 2023 – Present); Web Developer · Freelance at Valores (Mar 2022 – Feb 2023); Web Developer at POWER KICK (Feb 2020 – Feb 2023); Full-stack Developer · Intern at WE3 Academy (Aug 2020 – Apr 2022); Web Developer · Intern at MarketXLS (Sep 2019 – Dec 2019)"></p>
 
 <p align="center"><img src="https://raw.githubusercontent.com/aforamitdev/aforamitdev/main/assets/about.svg" alt="About: I specialize in performant frontends with React and TypeScript, backend services in Node.js and Go, and scalable systems built on microservices, caching and cloud infrastructure. Most of my recent work is AI-integrated. At KatanaPIM I brought LLM-assisted workflows into a system handling millions of product records. For Rai Computer I built MCP servers that let Claude run the business day to day — catalog, marketplace listings, quotations, the cost estimator and social posts — through typed, checked tool calls. I enjoy hard engineering problems, optimizing systems for scale, and working closely with product teams to ship features that matter."></p>
 
